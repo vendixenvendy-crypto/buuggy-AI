@@ -1,2 +1,2 @@
-# buuggy-AI
+index.html
 The official home of BuggyAI 🐛
